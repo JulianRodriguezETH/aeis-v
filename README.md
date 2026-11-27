@@ -97,7 +97,7 @@ The sticker, the banner and the wallpapers are in [`assets/`](assets) and [`wall
 - This repository hosts the downloads. The app is closed source.
 - Found a problem? Open an [issue](https://github.com/JulianRodriguezETH/aeis-v/issues) with your DAW version and your system.
 
-## En español
+## Español
 
 Aeis v es una app gratis que crea cadenas de voz para FL Studio y Ableton Live. Con <kbd>Espacio</kbd> genera una cadena completa, con la firma propia de tu instalación y ligada al género que elijas, y con el control en vivo el mixer de FL o la pista seleccionada en Ableton se ajusta sola. Escucha tu toma para encontrar la tonalidad y ajustar la cadena a tu voz. En FL Studio funciona con los plugins nativos y, si los tienes, usa Auto-Tune Pro y los Soundtoys; en Ableton usa los dispositivos de Live.
 
