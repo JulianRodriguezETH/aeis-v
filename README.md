@@ -34,13 +34,14 @@ In FL Studio, Aeis v works with FL's own plugins out of the box. When it finds b
 
 | Job | Plugin |
 |---|---|
+| Microphone | Acustica Audio Lava |
 | Tuning | Antares Auto-Tune Pro |
 | Drive | Soundtoys Decapitator |
 | Width | Soundtoys MicroShift |
 | Delay | Soundtoys EchoBoy |
 | Reverb | Soundtoys SuperPlate, Little Plate |
 
-FabFilter Pro-Q, Pro-C and Pro-DS are next. Plugins are re-measured every three months.
+With Lava, pick your own microphone and the one you want to sound like once; Aeis v sets how much of it you hear and the distance on every chain. FabFilter Pro-Q, Pro-C and Pro-DS are next. Plugins are re-measured every three months.
 
 In Ableton Live, Aeis v builds the chain with Live's own devices (EQ Eight, Compressor, Limiter and more), checked on Live 12 Suite.
 
@@ -105,6 +106,6 @@ Aeis v es una app gratis que crea cadenas de voz para FL Studio y Ableton Live. 
 
 <p align="center">
   <sub>© Aeis LLC. All artwork is original.<br>
-  FL Studio is a trademark of Image-Line. Ableton and Ableton Live are trademarks of Ableton AG. Auto-Tune is a trademark of Antares; Decapitator, EchoBoy, SuperPlate, Little Plate and MicroShift are trademarks of Soundtoys.<br>
+  FL Studio is a trademark of Image-Line. Ableton and Ableton Live are trademarks of Ableton AG. Auto-Tune is a trademark of Antares; Lava is a product of Acustica Audio; Decapitator, EchoBoy, SuperPlate, Little Plate and MicroShift are trademarks of Soundtoys.<br>
   Aeis v is not affiliated with any of them.</sub>
 </p>
